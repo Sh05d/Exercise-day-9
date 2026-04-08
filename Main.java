@@ -167,14 +167,20 @@ public class Main {
 
 
         //Question 10
-        double width = 5.6;
-        double height = 8.5;
+        try {
+            double width = 5.6;
+            double height = 8.5;
 
-        double area = height * width;
-        double perimeter = 2*(height + width);
+            double area = height * width;
+            double perimeter = 2 * (height + width);
 
-        System.out.printf("Area is "+width+" * "+height+" = %.2f\n",area);
-        System.out.printf("Perimeter is 2*("+width+" + "+height+") = %.2f\n",perimeter);
+            System.out.printf("Area is " + width + " * " + height + " = %.2f\n", area);
+            System.out.printf("Perimeter is 2*(" + width + " + " + height + ") = %.2f\n", perimeter);
+        }catch (InputMismatchException e){
+            System.out.println("Not a number"); //if height or width not number
+        }catch (Exception e){
+            System.out.println(e.getMessage());
+        }
 
 
 
